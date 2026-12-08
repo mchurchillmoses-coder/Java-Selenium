@@ -1,0 +1,34 @@
+package inheritances;
+
+
+
+class cat {
+	void sound() {
+		
+		System.out.println("meeawooo");
+	}
+}
+
+class dog extends cat{
+	@Override
+	void sound() {
+		System.out.println("vayww");
+	}
+}
+
+
+class lion{
+	void sound() {
+		System.out.println("aaaaaa");
+	}
+}
+public class animal {
+	public static void main(String[] args) {
+		
+		
+		
+		
+		
+	}
+
+}
