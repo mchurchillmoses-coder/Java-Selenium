@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Delete resource &apos;my-maven-project&apos;" deleteContents="false" description="Delete resource &apos;my-maven-project&apos;" element1="/my-maven-project" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1796022855061"/>
-</session>
